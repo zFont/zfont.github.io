@@ -1,9 +1,9 @@
 {
   "package_name": "com.htetznaing.zfont2",
-  "total_downloads": 181672626,
-  "total_downloads_formatted": "181,672,626",
+  "total_downloads": 181720383,
+  "total_downloads_formatted": "181,720,383",
   "total_downloads_summary": "181.7M",
-  "report_generated_at": "2026-12-20T15:00:22.725678",
+  "report_generated_at": "2026-12-21T18:31:24.680495",
   "data_period": {
     "start": "2020-12",
     "end": "2026-12"
@@ -11,8 +11,8 @@
   "summary": {
     "total_years": 7,
     "total_months": 73,
-    "average_downloads_per_month": 2488666,
-    "average_downloads_per_month_formatted": "2,488,666",
+    "average_downloads_per_month": 2489320,
+    "average_downloads_per_month_formatted": "2,489,320",
     "peak_month": {
       "month": "2021-01",
       "downloads": 3806572,
@@ -25,7 +25,7 @@
       "2023": 30766755,
       "2024": 30693379,
       "2025": 28322736,
-      "2026": 20919891
+      "2026": 20967648
     },
     "yearly_totals_formatted": {
       "2020": "585,877",
@@ -34,7 +34,7 @@
       "2023": "30,766,755",
       "2024": "30,693,379",
       "2025": "28,322,736",
-      "2026": "20,919,891"
+      "2026": "20,967,648"
     }
   },
   "monthly_data": {
@@ -110,6 +110,6 @@
     "2026-09": 1568867,
     "2026-10": 1610626,
     "2026-11": 1476840,
-    "2026-12": 777355
+    "2026-12": 825112
   }
 }
